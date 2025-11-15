@@ -1,0 +1,2 @@
+export { QuizController } from './QuizController';
+

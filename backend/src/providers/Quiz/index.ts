@@ -1,0 +1,2 @@
+export { QuizDataProvider } from './QuizDataProvider';
+
